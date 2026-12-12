@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "season": 2026,
- "generatedAt": "2026-12-04T21:20:58.479167+00:00",
- "scrapeDate": "2026-12-04",
+ "generatedAt": "2026-12-12T06:20:07.556955+00:00",
+ "scrapeDate": "2026-12-11",
  "source": "FantasyPros ECR via DynastyProcess (github.com/dynastyprocess/data), weekly scrape",
  "players": [
   {
@@ -10,22 +10,6 @@
    "sleeperId": "4984",
    "name": "Josh Allen",
    "team": "BUF",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036442",
-   "sleeperId": "6770",
-   "name": "Joe Burrow",
-   "team": "CIN",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039910",
-   "sleeperId": "11566",
-   "name": "Jayden Daniels",
-   "team": "WAS",
    "position": "QB",
    "flagged": false
   },
@@ -38,50 +22,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0039918",
-   "sleeperId": "11560",
-   "name": "Caleb Williams",
-   "team": "CHI",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036264",
-   "sleeperId": "6804",
-   "name": "Jordan Love",
-   "team": "GBP",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036971",
-   "sleeperId": "7523",
-   "name": "Trevor Lawrence",
-   "team": "JAC",
-   "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0033077",
-   "sleeperId": "3294",
-   "name": "Dak Prescott",
-   "team": "DAL",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0034869",
-   "sleeperId": "4943",
-   "name": "Sam Darnold",
-   "team": "SEA",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039163",
-   "sleeperId": "9758",
-   "name": "C.J. Stroud",
-   "team": "HOU",
+   "gsisId": "00-0037834",
+   "sleeperId": "8183",
+   "name": "Brock Purdy",
+   "team": "SFO",
    "position": "QB",
    "flagged": false
   },
@@ -94,10 +38,66 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037834",
-   "sleeperId": "8183",
-   "name": "Brock Purdy",
-   "team": "SFO",
+   "gsisId": "00-0036442",
+   "sleeperId": "6770",
+   "name": "Joe Burrow",
+   "team": "CIN",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039918",
+   "sleeperId": "11560",
+   "name": "Caleb Williams",
+   "team": "CHI",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039163",
+   "sleeperId": "9758",
+   "name": "C.J. Stroud",
+   "team": "HOU",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036264",
+   "sleeperId": "6804",
+   "name": "Jordan Love",
+   "team": "GBP",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040676",
+   "sleeperId": "12522",
+   "name": "Cam Ward",
+   "team": "TEN",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039150",
+   "sleeperId": "9228",
+   "name": "Bryce Young",
+   "team": "CAR",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0036971",
+   "sleeperId": "7523",
+   "name": "Trevor Lawrence",
+   "team": "JAC",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039910",
+   "sleeperId": "11566",
+   "name": "Jayden Daniels",
+   "team": "WAS",
    "position": "QB",
    "flagged": true
   },
@@ -110,66 +110,26 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0040676",
-   "sleeperId": "12522",
-   "name": "Cam Ward",
-   "team": "TEN",
+   "gsisId": "00-0039164",
+   "sleeperId": "9229",
+   "name": "Anthony Richardson Sr.",
+   "team": "IND",
    "position": "QB",
    "flagged": true
+  },
+  {
+   "gsisId": "00-0041562",
+   "sleeperId": "13269",
+   "name": "Fernando Mendoza",
+   "team": "LVR",
+   "position": "QB",
+   "flagged": false
   },
   {
    "gsisId": "00-0029604",
    "sleeperId": "1166",
    "name": "Kirk Cousins",
    "team": "MIN",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039732",
-   "sleeperId": "11563",
-   "name": "Bo Nix",
-   "team": "DEN",
-   "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0039917",
-   "sleeperId": "11559",
-   "name": "Michael Penix Jr.",
-   "team": "ATL",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039923",
-   "sleeperId": "11565",
-   "name": "J.J. McCarthy",
-   "team": "NYG",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0034855",
-   "sleeperId": "4892",
-   "name": "Baker Mayfield",
-   "team": "TBB",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0026498",
-   "sleeperId": "421",
-   "name": "Matthew Stafford",
-   "team": "LAR",
-   "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0039150",
-   "sleeperId": "9228",
-   "name": "Bryce Young",
-   "team": "CAR",
    "position": "QB",
    "flagged": false
   },
@@ -182,18 +142,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0039376",
-   "sleeperId": "11562",
-   "name": "Spencer Rattler",
-   "team": "NOS",
-   "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038476",
-   "sleeperId": "11292",
-   "name": "Tommy DeVito",
-   "team": "NEP",
+   "gsisId": "00-0039732",
+   "sleeperId": "11563",
+   "name": "Bo Nix",
+   "team": "DEN",
    "position": "QB",
    "flagged": false
   },
@@ -206,6 +158,70 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0034869",
+   "sleeperId": "4943",
+   "name": "Sam Darnold",
+   "team": "SEA",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0034855",
+   "sleeperId": "4892",
+   "name": "Baker Mayfield",
+   "team": "TBB",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033119",
+   "sleeperId": "3257",
+   "name": "Jacoby Brissett",
+   "team": "BAL",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0026498",
+   "sleeperId": "421",
+   "name": "Matthew Stafford",
+   "team": "LAR",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0030565",
+   "sleeperId": "1373",
+   "name": "Geno Smith",
+   "team": "NYJ",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039376",
+   "sleeperId": "11562",
+   "name": "Spencer Rattler",
+   "team": "NOS",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039923",
+   "sleeperId": "11565",
+   "name": "J.J. McCarthy",
+   "team": "NYG",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038476",
+   "sleeperId": "11292",
+   "name": "Tommy DeVito",
+   "team": "NEP",
+   "position": "QB",
+   "flagged": true
+  },
+  {
    "gsisId": "00-0034771",
    "sleeperId": "4972",
    "name": "Mason Rudolph",
@@ -214,18 +230,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0039577",
-   "sleeperId": "11648",
-   "name": "Kedon Slovis",
-   "team": "ARI",
+   "gsisId": "00-0027973",
+   "sleeperId": "829",
+   "name": "Andy Dalton",
+   "team": "ATL",
    "position": "QB",
    "flagged": false
   },
   {
-   "gsisId": "00-0036972",
-   "sleeperId": "7527",
-   "name": "Mac Jones",
-   "team": "SFO",
+   "gsisId": "00-0038128",
+   "sleeperId": "8161",
+   "name": "Malik Willis",
+   "team": "MIA",
    "position": "QB",
    "flagged": true
   },
@@ -235,7 +251,15 @@
    "name": "Kyle McCord",
    "team": "MIA",
    "position": "QB",
-   "flagged": false
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0032268",
+   "sleeperId": "2307",
+   "name": "Marcus Mariota",
+   "team": "WAS",
+   "position": "QB",
+   "flagged": true
   },
   {
    "gsisId": "00-0031503",
@@ -246,20 +270,20 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0036972",
+   "sleeperId": "7527",
+   "name": "Mac Jones",
+   "team": "SFO",
+   "position": "QB",
+   "flagged": false
+  },
+  {
    "gsisId": "00-0040464",
    "sleeperId": "12773",
    "name": "DJ Uiagalelei",
    "team": "LAC",
    "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041561",
-   "sleeperId": "13272",
-   "name": "Carson Beck",
-   "team": "ARI",
-   "position": "QB",
-   "flagged": true
+   "flagged": false
   },
   {
    "gsisId": "00-0036945",
@@ -270,34 +294,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0033869",
-   "sleeperId": "3976",
-   "name": "Mitchell Trubisky",
-   "team": "TEN",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0032950",
-   "sleeperId": "3161",
-   "name": "Carson Wentz",
-   "team": "MIN",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038550",
-   "sleeperId": "9998",
-   "name": "Hendon Hooker",
-   "team": "TEN",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0027973",
-   "sleeperId": "829",
-   "name": "Andy Dalton",
-   "team": "ATL",
+   "gsisId": "00-0038416",
+   "sleeperId": "11256",
+   "name": "Tyson Bagent",
+   "team": "CHI",
    "position": "QB",
    "flagged": false
   },
@@ -318,18 +318,26 @@
    "flagged": true
   },
   {
-   "gsisId": "00-0038416",
-   "sleeperId": "11256",
-   "name": "Tyson Bagent",
-   "team": "CHI",
+   "gsisId": "00-0038550",
+   "sleeperId": "9998",
+   "name": "Hendon Hooker",
+   "team": "TEN",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040206",
+   "sleeperId": "12470",
+   "name": "Riley Leonard",
+   "team": "IND",
    "position": "QB",
    "flagged": false
   },
   {
-   "gsisId": "00-0041117",
-   "sleeperId": "13557",
-   "name": "Athan Kaliakmanis",
-   "team": "WAS",
+   "gsisId": "00-0041568",
+   "sleeperId": "13275",
+   "name": "Ty Simpson",
+   "team": "LAR",
    "position": "QB",
    "flagged": false
   },
@@ -339,7 +347,55 @@
    "name": "Joshua Dobbs",
    "team": "DET",
    "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041117",
+   "sleeperId": "13557",
+   "name": "Athan Kaliakmanis",
+   "team": "WAS",
+   "position": "QB",
    "flagged": true
+  },
+  {
+   "gsisId": "00-0038102",
+   "sleeperId": "8160",
+   "name": "Kenny Pickett",
+   "team": "CAR",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0034577",
+   "sleeperId": "5127",
+   "name": "Kyle Allen",
+   "team": "BUF",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035710",
+   "sleeperId": "5870",
+   "name": "Daniel Jones",
+   "team": "ATL",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0028118",
+   "sleeperId": "827",
+   "name": "Tyrod Taylor",
+   "team": "GBP",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035264",
+   "sleeperId": "6136",
+   "name": "Jarrett Stidham",
+   "team": "DEN",
+   "position": "QB",
+   "flagged": false
   },
   {
    "gsisId": "00-0033319",
@@ -350,26 +406,90 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0026300",
-   "sleeperId": "260",
-   "name": "Josh Johnson",
-   "team": "ARI",
-   "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0037077",
-   "sleeperId": "8162",
-   "name": "Sam Howell",
-   "team": "DAL",
+   "gsisId": "00-0033869",
+   "sleeperId": "3976",
+   "name": "Mitchell Trubisky",
+   "team": "TEN",
    "position": "QB",
    "flagged": false
   },
   {
-   "gsisId": "00-0035264",
-   "sleeperId": "6136",
-   "name": "Jarrett Stidham",
-   "team": "DEN",
+   "gsisId": "00-0037013",
+   "sleeperId": "7538",
+   "name": "Zach Wilson",
+   "team": "NOS",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041056",
+   "sleeperId": "13303",
+   "name": "Cade Klubnik",
+   "team": "NYJ",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035228",
+   "sleeperId": "5849",
+   "name": "Kyler Murray",
+   "team": "MIN",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038579",
+   "sleeperId": "10866",
+   "name": "Aidan O'Connell",
+   "team": "LVR",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040234",
+   "sleeperId": "12500",
+   "name": "Quinn Ewers",
+   "team": "JAC",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041092",
+   "sleeperId": "13306",
+   "name": "Taylen Green",
+   "team": "CLE",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039107",
+   "sleeperId": "10857",
+   "name": "Stetson Bennett IV",
+   "team": "LAR",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038400",
+   "sleeperId": "9230",
+   "name": "Tanner McKee",
+   "team": "PHI",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040891",
+   "sleeperId": "13335",
+   "name": "Cole Payton",
+   "team": "PHI",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040673",
+   "sleeperId": "12510",
+   "name": "Jalen Milroe",
+   "team": "SEA",
    "position": "QB",
    "flagged": true
   },
@@ -382,66 +502,50 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0028118",
-   "sleeperId": "827",
-   "name": "Tyrod Taylor",
-   "team": "GBP",
-   "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0032268",
-   "sleeperId": "2307",
-   "name": "Marcus Mariota",
-   "team": "WAS",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040494",
-   "sleeperId": "12775",
-   "name": "Max Brosmer",
-   "team": "MIN",
-   "position": "QB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041092",
-   "sleeperId": "13306",
-   "name": "Taylen Green",
-   "team": "CLE",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039851",
-   "sleeperId": "11564",
-   "name": "Drake Maye",
-   "team": "NEP",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040398",
-   "sleeperId": "12538",
-   "name": "Brady Cook",
-   "team": "MIA",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040673",
-   "sleeperId": "12510",
-   "name": "Jalen Milroe",
-   "team": "SEA",
-   "position": "QB",
-   "flagged": false
-  },
-  {
    "gsisId": "00-0036898",
    "sleeperId": "7585",
    "name": "Davis Mills",
    "team": "HOU",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0041565",
+   "sleeperId": "13289",
+   "name": "Drew Allar",
+   "team": "PIT",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040743",
+   "sleeperId": "12545",
+   "name": "Tyler Shough",
+   "team": "NOS",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040981",
+   "sleeperId": "13350",
+   "name": "Joe Fagnano",
+   "team": "BAL",
+   "position": "QB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040704",
+   "sleeperId": "12486",
+   "name": "Dillon Gabriel",
+   "team": "CLE",
+   "position": "QB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040203",
+   "sleeperId": "12511",
+   "name": "Will Howard",
+   "team": "PIT",
    "position": "QB",
    "flagged": true
   },
@@ -454,14 +558,6 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0035228",
-   "sleeperId": "5849",
-   "name": "Kyler Murray",
-   "team": "MIN",
-   "position": "QB",
-   "flagged": false
-  },
-  {
    "gsisId": "00-0038998",
    "sleeperId": "10215",
    "name": "Jake Haener",
@@ -470,10 +566,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0035710",
-   "sleeperId": "5870",
-   "name": "Daniel Jones",
-   "team": "ATL",
+   "gsisId": "00-0040398",
+   "sleeperId": "12538",
+   "name": "Brady Cook",
+   "team": "MIA",
    "position": "QB",
    "flagged": false
   },
@@ -486,28 +582,12 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0038400",
-   "sleeperId": "9230",
-   "name": "Tanner McKee",
-   "team": "PHI",
-   "position": "QB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040203",
-   "sleeperId": "12511",
-   "name": "Will Howard",
-   "team": "PIT",
+   "gsisId": "00-0040906",
+   "sleeperId": "13404",
+   "name": "Garrett Nussmeier",
+   "team": "KCC",
    "position": "QB",
    "flagged": true
-  },
-  {
-   "gsisId": "00-0040704",
-   "sleeperId": "12486",
-   "name": "Dillon Gabriel",
-   "team": "CLE",
-   "position": "QB",
-   "flagged": false
   },
   {
    "gsisId": "00-0040589",
@@ -526,43 +606,11 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0039139",
-   "sleeperId": "9221",
-   "name": "Jahmyr Gibbs",
-   "team": "DET",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038542",
-   "sleeperId": "9509",
-   "name": "Bijan Robinson",
-   "team": "ATL",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033280",
-   "sleeperId": "4034",
-   "name": "Christian McCaffrey",
-   "team": "SFO",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039361",
-   "sleeperId": "11584",
-   "name": "Bucky Irving",
-   "team": "TBB",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041496",
-   "sleeperId": "13345",
-   "name": "Jonah Coleman",
-   "team": "DEN",
-   "position": "RB",
+   "gsisId": "00-0032434",
+   "sleeperId": "3357",
+   "name": "Brandon Allen",
+   "team": "NEP",
+   "position": "QB",
    "flagged": false
   },
   {
@@ -570,14 +618,6 @@
    "sleeperId": "7594",
    "name": "Chuba Hubbard",
    "team": "CAR",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037248",
-   "sleeperId": "8138",
-   "name": "James Cook III",
-   "team": "BUF",
    "position": "RB",
    "flagged": false
   },
@@ -590,6 +630,46 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0033280",
+   "sleeperId": "4034",
+   "name": "Christian McCaffrey",
+   "team": "SFO",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038542",
+   "sleeperId": "9509",
+   "name": "Bijan Robinson",
+   "team": "ATL",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037248",
+   "sleeperId": "8138",
+   "name": "James Cook III",
+   "team": "BUF",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039361",
+   "sleeperId": "11584",
+   "name": "Bucky Irving",
+   "team": "TBB",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039139",
+   "sleeperId": "9221",
+   "name": "Jahmyr Gibbs",
+   "team": "DET",
+   "position": "RB",
+   "flagged": true
+  },
+  {
    "gsisId": "00-0035261",
    "sleeperId": "5967",
    "name": "Tony Pollard",
@@ -598,10 +678,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0036997",
-   "sleeperId": "7588",
-   "name": "Javonte Williams",
-   "team": "DAL",
+   "gsisId": "00-0036223",
+   "sleeperId": "6813",
+   "name": "Jonathan Taylor",
+   "team": "IND",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041496",
+   "sleeperId": "13345",
+   "name": "Jonah Coleman",
+   "team": "DEN",
    "position": "RB",
    "flagged": false
   },
@@ -622,34 +710,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0036875",
-   "sleeperId": "7611",
-   "name": "Rhamondre Stevenson",
-   "team": "NEP",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035700",
-   "sleeperId": "5850",
-   "name": "Josh Jacobs",
-   "team": "GBP",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036275",
-   "sleeperId": "6790",
-   "name": "D'Andre Swift",
-   "team": "CHI",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037228",
-   "sleeperId": "8228",
-   "name": "Jaylen Warren",
-   "team": "PIT",
+   "gsisId": "00-0040122",
+   "sleeperId": "12527",
+   "name": "Ashton Jeanty",
+   "team": "LVR",
    "position": "RB",
    "flagged": false
   },
@@ -662,12 +726,76 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037840",
-   "sleeperId": "8150",
-   "name": "Kyren Williams",
-   "team": "LAR",
+   "gsisId": "00-0037228",
+   "sleeperId": "8228",
+   "name": "Jaylen Warren",
+   "team": "PIT",
    "position": "RB",
    "flagged": false
+  },
+  {
+   "gsisId": "00-0036275",
+   "sleeperId": "6790",
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035700",
+   "sleeperId": "5850",
+   "name": "Josh Jacobs",
+   "team": "GBP",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036875",
+   "sleeperId": "7611",
+   "name": "Rhamondre Stevenson",
+   "team": "NEP",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0032764",
+   "sleeperId": "3198",
+   "name": "Derrick Henry",
+   "team": "BAL",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0034844",
+   "sleeperId": "4866",
+   "name": "Saquon Barkley",
+   "team": "PHI",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038120",
+   "sleeperId": "8155",
+   "name": "Breece Hall",
+   "team": "NYJ",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040583",
+   "sleeperId": "12474",
+   "name": "Woody Marks",
+   "team": "HOU",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0036973",
+   "sleeperId": "7543",
+   "name": "Travis Etienne Jr.",
+   "team": "NOS",
+   "position": "RB",
+   "flagged": true
   },
   {
    "gsisId": "00-0038597",
@@ -675,29 +803,13 @@
    "name": "Chase Brown",
    "team": "CIN",
    "position": "RB",
-   "flagged": true
+   "flagged": false
   },
   {
    "gsisId": "00-0040242",
    "sleeperId": "12533",
    "name": "Jacory Croskey-Merritt",
    "team": "WAS",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040198",
-   "sleeperId": "12495",
-   "name": "Ollie Gordon II",
-   "team": "MIA",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037263",
-   "sleeperId": "8132",
-   "name": "Tyler Allgeier",
-   "team": "ARI",
    "position": "RB",
    "flagged": false
   },
@@ -710,36 +822,36 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0038611",
-   "sleeperId": "10219",
-   "name": "Chris Rodriguez Jr.",
-   "team": "JAC",
+   "gsisId": "00-0040236",
+   "sleeperId": "12534",
+   "name": "Kyle Monangai",
+   "team": "CHI",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0036973",
-   "sleeperId": "7543",
-   "name": "Travis Etienne Jr.",
-   "team": "NOS",
+   "gsisId": "00-0037840",
+   "sleeperId": "8150",
+   "name": "Kyren Williams",
+   "team": "LAR",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0040784",
-   "sleeperId": "12512",
-   "name": "Quinshon Judkins",
+   "gsisId": "00-0040162",
+   "sleeperId": "12469",
+   "name": "Dylan Sampson",
    "team": "CLE",
    "position": "RB",
-   "flagged": false
+   "flagged": true
   },
   {
-   "gsisId": "00-0034844",
-   "sleeperId": "4866",
-   "name": "Saquon Barkley",
-   "team": "PHI",
+   "gsisId": "00-0040730",
+   "sleeperId": "12489",
+   "name": "RJ Harvey",
+   "team": "DEN",
    "position": "RB",
-   "flagged": true
+   "flagged": false
   },
   {
    "gsisId": "00-0037525",
@@ -750,42 +862,42 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0035685",
-   "sleeperId": "5892",
-   "name": "David Montgomery",
-   "team": "HOU",
+   "gsisId": "00-0034975",
+   "sleeperId": "5995",
+   "name": "Justice Hill",
+   "team": "BAL",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0040715",
-   "sleeperId": "12481",
-   "name": "Cam Skattebo",
-   "team": "NYG",
+   "gsisId": "00-0039794",
+   "sleeperId": "11576",
+   "name": "Braelon Allen",
+   "team": "NYJ",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040198",
+   "sleeperId": "12495",
+   "name": "Ollie Gordon II",
+   "team": "MIA",
    "position": "RB",
    "flagged": true
   },
   {
-   "gsisId": "00-0040162",
-   "sleeperId": "12469",
-   "name": "Dylan Sampson",
+   "gsisId": "00-0040784",
+   "sleeperId": "12512",
+   "name": "Quinshon Judkins",
    "team": "CLE",
    "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041013",
-   "sleeperId": "13337",
-   "name": "Emmett Johnson",
-   "team": "KCC",
-   "position": "RB",
    "flagged": true
   },
   {
-   "gsisId": "00-0041512",
-   "sleeperId": "13286",
-   "name": "Jadarian Price",
-   "team": "SEA",
+   "gsisId": "00-0032104",
+   "sleeperId": "2359",
+   "name": "Ameer Abdullah",
+   "team": "JAC",
    "position": "RB",
    "flagged": false
   },
@@ -794,110 +906,6 @@
    "sleeperId": "4147",
    "name": "Samaje Perine",
    "team": "CIN",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039746",
-   "sleeperId": "11577",
-   "name": "Will Shipley",
-   "team": "PHI",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040236",
-   "sleeperId": "12534",
-   "name": "Kyle Monangai",
-   "team": "CHI",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040583",
-   "sleeperId": "12474",
-   "name": "Woody Marks",
-   "team": "HOU",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036139",
-   "sleeperId": "7021",
-   "name": "Rico Dowdle",
-   "team": "PIT",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033699",
-   "sleeperId": "4663",
-   "name": "Austin Ekeler",
-   "team": "WAS",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033906",
-   "sleeperId": "4035",
-   "name": "Alvin Kamara",
-   "team": "NOS",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0035250",
-   "sleeperId": "6130",
-   "name": "Devin Singletary",
-   "team": "NYG",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041052",
-   "sleeperId": "13414",
-   "name": "Kaelon Black",
-   "team": "SFO",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0032104",
-   "sleeperId": "2359",
-   "name": "Ameer Abdullah",
-   "team": "JAC",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040730",
-   "sleeperId": "12489",
-   "name": "RJ Harvey",
-   "team": "DEN",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0035537",
-   "sleeperId": "6039",
-   "name": "Ty Johnson",
-   "team": "BUF",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037256",
-   "sleeperId": "8136",
-   "name": "Rachaad White",
-   "team": "WAS",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040556",
-   "sleeperId": "12491",
-   "name": "Corey Kiner",
-   "team": "NEP",
    "position": "RB",
    "flagged": false
   },
@@ -915,6 +923,38 @@
    "name": "Sione Vaki",
    "team": "DET",
    "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0041013",
+   "sleeperId": "13337",
+   "name": "Emmett Johnson",
+   "team": "KCC",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038611",
+   "sleeperId": "10219",
+   "name": "Chris Rodriguez Jr.",
+   "team": "JAC",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033699",
+   "sleeperId": "4663",
+   "name": "Austin Ekeler",
+   "team": "WAS",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035250",
+   "sleeperId": "6130",
+   "name": "Devin Singletary",
+   "team": "NYG",
+   "position": "RB",
    "flagged": false
   },
   {
@@ -926,50 +966,74 @@
    "flagged": true
   },
   {
-   "gsisId": "00-0040142",
-   "sleeperId": "12504",
-   "name": "Kaleb Johnson",
-   "team": "GBP",
+   "gsisId": "00-0040878",
+   "sleeperId": "13305",
+   "name": "Mike Washington Jr.",
+   "team": "LVR",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0038685",
-   "sleeperId": "11370",
-   "name": "Chris Brooks",
-   "team": "GBP",
+   "gsisId": "00-0038797",
+   "sleeperId": "11435",
+   "name": "Emanuel Wilson",
+   "team": "SEA",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0038951",
-   "sleeperId": "9506",
-   "name": "Sean Tucker",
-   "team": "TBB",
+   "gsisId": "00-0041052",
+   "sleeperId": "13414",
+   "name": "Kaelon Black",
+   "team": "SFO",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0039875",
-   "sleeperId": "11575",
-   "name": "Ray Davis",
+   "gsisId": "00-0039746",
+   "sleeperId": "11577",
+   "name": "Will Shipley",
+   "team": "PHI",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033906",
+   "sleeperId": "4035",
+   "name": "Alvin Kamara",
+   "team": "NOS",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035537",
+   "sleeperId": "6039",
+   "name": "Ty Johnson",
    "team": "BUF",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0039874",
-   "sleeperId": "11643",
-   "name": "Jaylen Wright",
-   "team": "MIA",
+   "gsisId": "00-0038454",
+   "sleeperId": "9511",
+   "name": "Keaton Mitchell",
+   "team": "LAC",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0040238",
-   "sleeperId": "12544",
-   "name": "LeQuint Allen Jr.",
-   "team": "JAC",
+   "gsisId": "00-0040715",
+   "sleeperId": "12481",
+   "name": "Cam Skattebo",
+   "team": "NYG",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0037256",
+   "sleeperId": "8136",
+   "name": "Rachaad White",
+   "team": "WAS",
    "position": "RB",
    "flagged": false
   },
@@ -982,66 +1046,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0029892",
-   "sleeperId": "1379",
-   "name": "Kyle Juszczyk",
-   "team": "SFO",
+   "gsisId": "00-0040556",
+   "sleeperId": "12491",
+   "name": "Corey Kiner",
+   "team": "NEP",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0037410",
-   "sleeperId": "8194",
-   "name": "Jashaun Corbin",
-   "team": "DAL",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039811",
-   "sleeperId": "11581",
-   "name": "MarShawn Lloyd",
-   "team": "GBP",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040644",
-   "sleeperId": "12531",
-   "name": "Trevor Etienne",
-   "team": "CAR",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037085",
-   "sleeperId": "8208",
-   "name": "Tyler Badie",
-   "team": "DEN",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038397",
-   "sleeperId": "9220",
-   "name": "Evan Hull",
-   "team": "ARI",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041129",
-   "sleeperId": "13403",
-   "name": "Jam Miller",
-   "team": "ATL",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036906",
-   "sleeperId": "7608",
-   "name": "Khalil Herbert",
-   "team": "ATL",
+   "gsisId": "00-0039874",
+   "sleeperId": "11643",
+   "name": "Jaylen Wright",
+   "team": "MIA",
    "position": "RB",
    "flagged": false
   },
@@ -1054,22 +1070,6 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037157",
-   "sleeperId": "8122",
-   "name": "Bam Knight",
-   "team": "ARI",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0036158",
-   "sleeperId": "6806",
-   "name": "J.K. Dobbins",
-   "team": "FA",
-   "position": "RB",
-   "flagged": true
-  },
-  {
    "gsisId": "00-0040719",
    "sleeperId": "12490",
    "name": "Bhayshul Tuten",
@@ -1078,10 +1078,162 @@
    "flagged": true
   },
   {
+   "gsisId": "00-0038951",
+   "sleeperId": "9506",
+   "name": "Sean Tucker",
+   "team": "TBB",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037197",
+   "sleeperId": "8205",
+   "name": "Isiah Pacheco",
+   "team": "DET",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038685",
+   "sleeperId": "11370",
+   "name": "Chris Brooks",
+   "team": "GBP",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039875",
+   "sleeperId": "11575",
+   "name": "Ray Davis",
+   "team": "BUF",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036139",
+   "sleeperId": "7021",
+   "name": "Rico Dowdle",
+   "team": "PIT",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040466",
+   "sleeperId": "12472",
+   "name": "Raheim Sanders",
+   "team": "CLE",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038705",
+   "sleeperId": "11199",
+   "name": "Emari Demercado",
+   "team": "HOU",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040142",
+   "sleeperId": "12504",
+   "name": "Kaleb Johnson",
+   "team": "GBP",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0029892",
+   "sleeperId": "1379",
+   "name": "Kyle Juszczyk",
+   "team": "SFO",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041096",
+   "sleeperId": "13405",
+   "name": "Kaytron Allen",
+   "team": "MIA",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038555",
+   "sleeperId": "9225",
+   "name": "Tank Bigsby",
+   "team": "PHI",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036158",
+   "sleeperId": "6806",
+   "name": "J.K. Dobbins",
+   "team": "JAC",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040238",
+   "sleeperId": "12544",
+   "name": "LeQuint Allen Jr.",
+   "team": "JAC",
+   "position": "RB",
+   "flagged": false
+  },
+  {
    "gsisId": "00-0040886",
    "sleeperId": "13288",
    "name": "Nicholas Singleton",
    "team": "TEN",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037085",
+   "sleeperId": "8208",
+   "name": "Tyler Badie",
+   "team": "DEN",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036906",
+   "sleeperId": "7608",
+   "name": "Khalil Herbert",
+   "team": "ATL",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041125",
+   "sleeperId": "13424",
+   "name": "Seth McGowan",
+   "team": "IND",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040429",
+   "sleeperId": "12787",
+   "name": "Josh Williams",
+   "team": "TBB",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040644",
+   "sleeperId": "12531",
+   "name": "Trevor Etienne",
+   "team": "CAR",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040179",
+   "sleeperId": "12471",
+   "name": "DJ Giddens",
+   "team": "IND",
    "position": "RB",
    "flagged": false
   },
@@ -1094,26 +1246,130 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0038738",
-   "sleeperId": "11510",
-   "name": "Hunter Luepke",
-   "team": "DAL",
+   "gsisId": "00-0041129",
+   "sleeperId": "13403",
+   "name": "Jam Miller",
+   "team": "ATL",
    "position": "RB",
    "flagged": false
-  },
-  {
-   "gsisId": "00-0041096",
-   "sleeperId": "13405",
-   "name": "Kaytron Allen",
-   "team": "MIA",
-   "position": "RB",
-   "flagged": true
   },
   {
    "gsisId": "00-0036425",
    "sleeperId": "6931",
    "name": "DeeJay Dallas",
    "team": "MIN",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039391",
+   "sleeperId": "11647",
+   "name": "Kimani Vidal",
+   "team": "LAC",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039405",
+   "sleeperId": "11588",
+   "name": "Jawhar Jordan",
+   "team": "HOU",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038409",
+   "sleeperId": "9510",
+   "name": "Lew Nichols III",
+   "team": "PIT",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036265",
+   "sleeperId": "6828",
+   "name": "A.J. Dillon",
+   "team": "PHI",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039811",
+   "sleeperId": "11581",
+   "name": "MarShawn Lloyd",
+   "team": "GBP",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039021",
+   "sleeperId": "10235",
+   "name": "Roschon Johnson",
+   "team": "CHI",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033376",
+   "sleeperId": "4353",
+   "name": "Patrick Ricard",
+   "team": "NYG",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036727",
+   "sleeperId": "8025",
+   "name": "Adam Prentice",
+   "team": "DEN",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": null,
+   "sleeperId": null,
+   "name": "DJ Herman",
+   "team": "MIA",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": null,
+   "sleeperId": null,
+   "name": "Max Bredeson",
+   "team": "MIN",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040208",
+   "sleeperId": "12543",
+   "name": "Tahj Brooks",
+   "team": "CIN",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038896",
+   "sleeperId": "11237",
+   "name": "Jacob Saylors",
+   "team": "DET",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0037594",
+   "sleeperId": "8254",
+   "name": "Julius Chestnut",
+   "team": "TEN",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040039",
+   "sleeperId": "12928",
+   "name": "Amar Johnson",
+   "team": "LAC",
    "position": "RB",
    "flagged": false
   },
@@ -1126,12 +1382,108 @@
    "flagged": true
   },
   {
-   "gsisId": "00-0038454",
-   "sleeperId": "9511",
-   "name": "Keaton Mitchell",
-   "team": "LAC",
+   "gsisId": "00-0039407",
+   "sleeperId": "11574",
+   "name": "Dylan Laube",
+   "team": "LVR",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037557",
+   "sleeperId": "8195",
+   "name": "Ronnie Rivers",
+   "team": "LAR",
    "position": "RB",
    "flagged": true
+  },
+  {
+   "gsisId": "00-0040177",
+   "sleeperId": "12467",
+   "name": "Jordan James",
+   "team": "SFO",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035594",
+   "sleeperId": "6012",
+   "name": "Travis Homer",
+   "team": "PIT",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036187",
+   "sleeperId": "7204",
+   "name": "Reggie Gilliam",
+   "team": "NEP",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039796",
+   "sleeperId": "11570",
+   "name": "Rasheen Ali",
+   "team": "BAL",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039798",
+   "sleeperId": "11571",
+   "name": "Isaiah Davis",
+   "team": "NYJ",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": null,
+   "sleeperId": "13603",
+   "name": "Gregory Desrosiers Jr.",
+   "team": "NYG",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040021",
+   "sleeperId": "12738",
+   "name": "Phil Mafah",
+   "team": "NYG",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0034959",
+   "sleeperId": "6323",
+   "name": "Andrew Beck",
+   "team": "NYJ",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": null,
+   "sleeperId": null,
+   "name": "Nate Carter",
+   "team": "KCC",
+   "position": "RB",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033854",
+   "sleeperId": "4718",
+   "name": "Dare Ogunbowale",
+   "team": "HOU",
+   "position": "RB",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0041178",
+   "sleeperId": "13418",
+   "name": "Robert Henry Jr.",
+   "team": "WAS",
+   "position": "RB",
+   "flagged": false
   },
   {
    "gsisId": "00-0041326",
@@ -1150,154 +1502,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0038705",
-   "sleeperId": "11199",
-   "name": "Emari Demercado",
-   "team": "HOU",
+   "gsisId": "00-0040959",
+   "sleeperId": "13419",
+   "name": "Jaydn Ott",
+   "team": "KCC",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0036727",
-   "sleeperId": "8025",
-   "name": "Adam Prentice",
-   "team": "DEN",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036919",
-   "sleeperId": "7567",
-   "name": "Kenny Gainwell",
-   "team": "TBB",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038551",
-   "sleeperId": "9757",
-   "name": "Kendre Miller",
-   "team": "DAL",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040177",
-   "sleeperId": "12467",
-   "name": "Jordan James",
-   "team": "SFO",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036567",
-   "sleeperId": "7561",
-   "name": "Elijah Mitchell",
-   "team": "FA",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040039",
-   "sleeperId": "12928",
-   "name": "Amar Johnson",
-   "team": "LAC",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033376",
-   "sleeperId": "4353",
-   "name": "Patrick Ricard",
-   "team": "NYG",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039391",
-   "sleeperId": "11647",
-   "name": "Kimani Vidal",
-   "team": "LAC",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": null,
-   "sleeperId": null,
-   "name": "DJ Herman",
-   "team": "MIA",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040208",
-   "sleeperId": "12543",
-   "name": "Tahj Brooks",
-   "team": "CIN",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040466",
-   "sleeperId": "12472",
-   "name": "Raheim Sanders",
-   "team": "CLE",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037197",
-   "sleeperId": "8205",
-   "name": "Isiah Pacheco",
-   "team": "DET",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": null,
-   "sleeperId": "13603",
-   "name": "Gregory Desrosiers Jr.",
-   "team": "NYG",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": null,
-   "sleeperId": null,
-   "name": "Max Bredeson",
-   "team": "MIN",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038389",
-   "sleeperId": "9227",
-   "name": "Israel Abanikanda",
-   "team": "DAL",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038409",
-   "sleeperId": "9510",
-   "name": "Lew Nichols III",
-   "team": "PIT",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040429",
-   "sleeperId": "12787",
-   "name": "Josh Williams",
-   "team": "TBB",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036187",
-   "sleeperId": "7204",
-   "name": "Reggie Gilliam",
-   "team": "NEP",
+   "gsisId": "00-0040888",
+   "sleeperId": "13302",
+   "name": "Adam Randall",
+   "team": "BAL",
    "position": "RB",
    "flagged": true
   },
@@ -1307,141 +1523,45 @@
    "name": "Cody Schrader",
    "team": "DEN",
    "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038098",
-   "sleeperId": "8116",
-   "name": "Pierre Strong Jr.",
-   "team": "GBP",
-   "position": "RB",
    "flagged": true
   },
   {
-   "gsisId": "00-0040586",
-   "sleeperId": "12457",
-   "name": "Jaydon Blue",
-   "team": "PHI",
+   "gsisId": "00-0040394",
+   "sleeperId": "12939",
+   "name": "Anthony Tyus III",
+   "team": "CAR",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0037557",
-   "sleeperId": "8195",
-   "name": "Ronnie Rivers",
-   "team": "LAR",
+   "gsisId": "00-0036842",
+   "sleeperId": "7720",
+   "name": "Kene Nwangwu",
+   "team": "NYJ",
    "position": "RB",
    "flagged": true
   },
   {
-   "gsisId": "00-0038555",
-   "sleeperId": "9225",
-   "name": "Tank Bigsby",
-   "team": "PHI",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0039021",
-   "sleeperId": "10235",
-   "name": "Roschon Johnson",
-   "team": "CHI",
+   "gsisId": "00-0041277",
+   "sleeperId": "13339",
+   "name": "Davon Booth",
+   "team": "IND",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0040959",
-   "sleeperId": "13419",
-   "name": "Jaydn Ott",
-   "team": "KCC",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": null,
-   "sleeperId": null,
-   "name": "Nate Carter",
-   "team": "KCC",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037594",
-   "sleeperId": "8254",
-   "name": "Julius Chestnut",
-   "team": "TEN",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0037267",
-   "sleeperId": "8143",
-   "name": "Jerome Ford",
-   "team": "ARI",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": null,
-   "sleeperId": null,
+   "gsisId": "00-0039466",
+   "sleeperId": "12036",
    "name": "Ian Wheeler",
    "team": "LAC",
    "position": "RB",
    "flagged": false
   },
   {
-   "gsisId": "00-0041178",
-   "sleeperId": "13418",
-   "name": "Robert Henry Jr.",
-   "team": "WAS",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038896",
-   "sleeperId": "11237",
-   "name": "Jacob Saylors",
-   "team": "DET",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038040",
-   "sleeperId": "8139",
-   "name": "Zamir White",
-   "team": "NOS",
-   "position": "RB",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0035594",
-   "sleeperId": "6012",
-   "name": "Travis Homer",
+   "gsisId": "00-0041490",
+   "sleeperId": "13423",
+   "name": "Eli Heidenreich",
    "team": "PIT",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038797",
-   "sleeperId": "11435",
-   "name": "Emanuel Wilson",
-   "team": "SEA",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033854",
-   "sleeperId": "4718",
-   "name": "Dare Ogunbowale",
-   "team": "HOU",
-   "position": "RB",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033553",
-   "sleeperId": "4137",
-   "name": "James Conner",
-   "team": "ARI",
    "position": "RB",
    "flagged": false
   },
@@ -1454,14 +1574,6 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0036900",
-   "sleeperId": "7564",
-   "name": "Ja'Marr Chase",
-   "team": "CIN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
    "gsisId": "00-0036963",
    "sleeperId": "7547",
    "name": "Amon-Ra St. Brown",
@@ -1470,10 +1582,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0036358",
-   "sleeperId": "6786",
-   "name": "CeeDee Lamb",
-   "team": "DAL",
+   "gsisId": "00-0036900",
+   "sleeperId": "7564",
+   "name": "Ja'Marr Chase",
+   "team": "CIN",
    "position": "WR",
    "flagged": false
   },
@@ -1483,7 +1595,7 @@
    "name": "Justin Jefferson",
    "team": "MIN",
    "position": "WR",
-   "flagged": true
+   "flagged": false
   },
   {
    "gsisId": "00-0036912",
@@ -1494,18 +1606,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037238",
-   "sleeperId": "8112",
-   "name": "Drake London",
-   "team": "ATL",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039337",
-   "sleeperId": "11632",
-   "name": "Malik Nabers",
-   "team": "NYG",
+   "gsisId": "00-0041438",
+   "sleeperId": "13279",
+   "name": "Carnell Tate",
+   "team": "TEN",
    "position": "WR",
    "flagged": false
   },
@@ -1523,13 +1627,13 @@
    "name": "Christian Watson",
    "team": "GBP",
    "position": "WR",
-   "flagged": false
+   "flagged": true
   },
   {
-   "gsisId": "00-0037239",
-   "sleeperId": "8144",
-   "name": "Chris Olave",
-   "team": "NOS",
+   "gsisId": "00-0039064",
+   "sleeperId": "9997",
+   "name": "Zay Flowers",
+   "team": "BAL",
    "position": "WR",
    "flagged": false
   },
@@ -1542,10 +1646,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037247",
-   "sleeperId": "8137",
-   "name": "George Pickens",
-   "team": "DAL",
+   "gsisId": "00-0037238",
+   "sleeperId": "8112",
+   "name": "Drake London",
+   "team": "ATL",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040124",
+   "sleeperId": "12526",
+   "name": "Tetairoa McMillan",
+   "team": "CAR",
    "position": "WR",
    "flagged": false
   },
@@ -1555,21 +1667,21 @@
    "name": "Mike Evans",
    "team": "SFO",
    "position": "WR",
-   "flagged": true
+   "flagged": false
   },
   {
-   "gsisId": "00-0041438",
-   "sleeperId": "13279",
-   "name": "Carnell Tate",
-   "team": "TEN",
+   "gsisId": "00-0037239",
+   "sleeperId": "8144",
+   "name": "Chris Olave",
+   "team": "NOS",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0031588",
-   "sleeperId": "2449",
-   "name": "Stefon Diggs",
-   "team": "WAS",
+   "gsisId": "00-0037240",
+   "sleeperId": "8148",
+   "name": "Jameson Williams",
+   "team": "DET",
    "position": "WR",
    "flagged": false
   },
@@ -1577,6 +1689,22 @@
    "gsisId": "00-0040735",
    "sleeperId": "12519",
    "name": "Luther Burden III",
+   "team": "CHI",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039915",
+   "sleeperId": "11635",
+   "name": "Ladd McConkey",
+   "team": "LAC",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039919",
+   "sleeperId": "11620",
+   "name": "Rome Odunze",
    "team": "CHI",
    "position": "WR",
    "flagged": false
@@ -1590,6 +1718,22 @@
    "flagged": true
   },
   {
+   "gsisId": "00-0039337",
+   "sleeperId": "11632",
+   "name": "Malik Nabers",
+   "team": "NYG",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037740",
+   "sleeperId": "8146",
+   "name": "Garrett Wilson",
+   "team": "NYJ",
+   "position": "WR",
+   "flagged": false
+  },
+  {
    "gsisId": "00-0034827",
    "sleeperId": "4983",
    "name": "DJ Moore",
@@ -1598,20 +1742,28 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037240",
-   "sleeperId": "8148",
-   "name": "Jameson Williams",
-   "team": "DET",
+   "gsisId": "00-0031588",
+   "sleeperId": "2449",
+   "name": "Stefon Diggs",
+   "team": "WAS",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0040124",
-   "sleeperId": "12526",
-   "name": "Tetairoa McMillan",
-   "team": "CAR",
+   "gsisId": "00-0038997",
+   "sleeperId": "9500",
+   "name": "Josh Downs",
+   "team": "KCC",
    "position": "WR",
    "flagged": false
+  },
+  {
+   "gsisId": "00-0039491",
+   "sleeperId": "11646",
+   "name": "Jalen Coker",
+   "team": "CAR",
+   "position": "WR",
+   "flagged": true
   },
   {
    "gsisId": "00-0041547",
@@ -1622,50 +1774,34 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0039919",
-   "sleeperId": "11620",
-   "name": "Rome Odunze",
-   "team": "CHI",
+   "gsisId": "00-0037261",
+   "sleeperId": "8134",
+   "name": "Khalil Shakir",
+   "team": "BUF",
    "position": "WR",
    "flagged": false
+  },
+  {
+   "gsisId": "00-0036410",
+   "sleeperId": "6801",
+   "name": "Tee Higgins",
+   "team": "CIN",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0030279",
+   "sleeperId": "1479",
+   "name": "Keenan Allen",
+   "team": "SFO",
+   "position": "WR",
+   "flagged": true
   },
   {
    "gsisId": "00-0039067",
    "sleeperId": "10229",
    "name": "Rashee Rice",
    "team": "KCC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036613",
-   "sleeperId": "7526",
-   "name": "Jaylen Waddle",
-   "team": "DEN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0037261",
-   "sleeperId": "8134",
-   "name": "Khalil Shakir",
-   "team": "BUF",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0039491",
-   "sleeperId": "11646",
-   "name": "Jalen Coker",
-   "team": "CAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039915",
-   "sleeperId": "11635",
-   "name": "Ladd McConkey",
-   "team": "LAC",
    "position": "WR",
    "flagged": false
   },
@@ -1678,54 +1814,6 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0041100",
-   "sleeperId": "13394",
-   "name": "Josh Cameron",
-   "team": "JAC",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041029",
-   "sleeperId": "13281",
-   "name": "Jordyn Tyson",
-   "team": "NOS",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038997",
-   "sleeperId": "9500",
-   "name": "Josh Downs",
-   "team": "KCC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035640",
-   "sleeperId": "5846",
-   "name": "DK Metcalf",
-   "team": "PIT",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040590",
-   "sleeperId": "12718",
-   "name": "Konata Mumpfield",
-   "team": "LAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041042",
-   "sleeperId": "13285",
-   "name": "Malachi Fields",
-   "team": "NYG",
-   "position": "WR",
-   "flagged": false
-  },
-  {
    "gsisId": "00-0041523",
    "sleeperId": "13296",
    "name": "Caleb Douglas",
@@ -1734,65 +1822,9 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0040867",
-   "sleeperId": "13294",
-   "name": "Makai Lemon",
-   "team": "PHI",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0030279",
-   "sleeperId": "1479",
-   "name": "Keenan Allen",
-   "team": "SFO",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040705",
-   "sleeperId": "12540",
-   "name": "Chimere Dike",
-   "team": "TEN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038977",
-   "sleeperId": "9502",
-   "name": "Tank Dell",
-   "team": "HOU",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037742",
-   "sleeperId": "8135",
-   "name": "Treylon Burks",
-   "team": "WAS",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039424",
-   "sleeperId": "11834",
-   "name": "Devaughn Vele",
-   "team": "NOS",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040727",
-   "sleeperId": "12509",
-   "name": "Tre' Harris",
-   "team": "LAC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041489",
-   "sleeperId": "13274",
-   "name": "Germie Bernard",
+   "gsisId": "00-0035640",
+   "sleeperId": "5846",
+   "name": "DK Metcalf",
    "team": "PIT",
    "position": "WR",
    "flagged": false
@@ -1806,10 +1838,82 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0036613",
+   "sleeperId": "7526",
+   "name": "Jaylen Waddle",
+   "team": "DEN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040590",
+   "sleeperId": "12718",
+   "name": "Konata Mumpfield",
+   "team": "LAR",
+   "position": "WR",
+   "flagged": true
+  },
+  {
    "gsisId": "00-0041037",
    "sleeperId": "13346",
    "name": "Denzel Boston",
    "team": "CLE",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038994",
+   "sleeperId": "9756",
+   "name": "Jordan Addison",
+   "team": "MIN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040867",
+   "sleeperId": "13294",
+   "name": "Makai Lemon",
+   "team": "PHI",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041029",
+   "sleeperId": "13281",
+   "name": "Jordyn Tyson",
+   "team": "NOS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040170",
+   "sleeperId": "12499",
+   "name": "Elic Ayomanor",
+   "team": "TEN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039890",
+   "sleeperId": "11625",
+   "name": "Adonai Mitchell",
+   "team": "NYJ",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038977",
+   "sleeperId": "9502",
+   "name": "Tank Dell",
+   "team": "HOU",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041100",
+   "sleeperId": "13394",
+   "name": "Josh Cameron",
+   "team": "JAC",
    "position": "WR",
    "flagged": true
   },
@@ -1817,6 +1921,54 @@
    "gsisId": "00-0038618",
    "sleeperId": "10218",
    "name": "Xavier Hutchinson",
+   "team": "HOU",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039424",
+   "sleeperId": "11834",
+   "name": "Devaughn Vele",
+   "team": "NOS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038563",
+   "sleeperId": "10213",
+   "name": "Tre Tucker",
+   "team": "LVR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041042",
+   "sleeperId": "13285",
+   "name": "Malachi Fields",
+   "team": "NYG",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041511",
+   "sleeperId": "13276",
+   "name": "Omar Cooper Jr.",
+   "team": "NYJ",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040727",
+   "sleeperId": "12509",
+   "name": "Tre' Harris",
+   "team": "LAC",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039849",
+   "sleeperId": "11628",
+   "name": "Marvin Harrison Jr.",
    "team": "HOU",
    "position": "WR",
    "flagged": false
@@ -1830,30 +1982,6 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0034348",
-   "sleeperId": "5045",
-   "name": "Courtland Sutton",
-   "team": "DEN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039410",
-   "sleeperId": "11783",
-   "name": "Ryan Flournoy",
-   "team": "DAL",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033908",
-   "sleeperId": "4039",
-   "name": "Cooper Kupp",
-   "team": "SEA",
-   "position": "WR",
-   "flagged": false
-  },
-  {
    "gsisId": "00-0038621",
    "sleeperId": "9501",
    "name": "DeMario Douglas",
@@ -1862,58 +1990,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0041048",
-   "sleeperId": "13317",
-   "name": "Ted Hurst III",
-   "team": "TBB",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036410",
-   "sleeperId": "6801",
-   "name": "Tee Higgins",
-   "team": "CIN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0039849",
-   "sleeperId": "11628",
-   "name": "Marvin Harrison Jr.",
-   "team": "HOU",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0032464",
-   "sleeperId": "3634",
-   "name": "Kalif Raymond",
-   "team": "CHI",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040170",
-   "sleeperId": "12499",
-   "name": "Elic Ayomanor",
-   "team": "TEN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033921",
-   "sleeperId": "4037",
-   "name": "Chris Godwin Jr.",
-   "team": "TBB",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039893",
-   "sleeperId": "11631",
-   "name": "Brian Thomas Jr.",
-   "team": "JAC",
+   "gsisId": "00-0037742",
+   "sleeperId": "8135",
+   "name": "Treylon Burks",
+   "team": "WAS",
    "position": "WR",
    "flagged": false
   },
@@ -1926,105 +2006,17 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0036646",
-   "sleeperId": "7812",
-   "name": "Simi Fehoko",
-   "team": "ARI",
+   "gsisId": "00-0040522",
+   "sleeperId": "12520",
+   "name": "Xavier Restrepo",
+   "team": "TEN",
    "position": "WR",
    "flagged": true
   },
   {
-   "gsisId": "00-0036407",
-   "sleeperId": "6783",
-   "name": "Jerry Jeudy",
-   "team": "CLE",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0037545",
-   "sleeperId": "8676",
-   "name": "Rashid Shaheed",
-   "team": "SEA",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039901",
-   "sleeperId": "11637",
-   "name": "Keon Coleman",
-   "team": "BUF",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041368",
-   "sleeperId": "13670",
-   "name": "Harrison Wallace III",
-   "team": "ARI",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038619",
-   "sleeperId": "10226",
-   "name": "Andrei Iosivas",
-   "team": "CIN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0039894",
-   "sleeperId": "11624",
-   "name": "Xavier Worthy",
-   "team": "KCC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038544",
-   "sleeperId": "9754",
-   "name": "Quentin Johnston",
-   "team": "LAC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040154",
-   "sleeperId": "12496",
-   "name": "Tai Felton",
-   "team": "MIN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038994",
-   "sleeperId": "9756",
-   "name": "Jordan Addison",
-   "team": "MIN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040009",
-   "sleeperId": "12482",
-   "name": "Savion Williams",
-   "team": "GBP",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035719",
-   "sleeperId": "5872",
-   "name": "Deebo Samuel Sr.",
-   "team": "SFO",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": null,
-   "sleeperId": null,
-   "name": "Roman Wilson",
+   "gsisId": "00-0041489",
+   "sleeperId": "13274",
+   "name": "Germie Bernard",
    "team": "PIT",
    "position": "WR",
    "flagged": false
@@ -2035,165 +2027,37 @@
    "name": "Romeo Doubs",
    "team": "NEP",
    "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041525",
-   "sleeperId": "13311",
-   "name": "Chris Bell",
-   "team": "MIA",
-   "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0036252",
-   "sleeperId": "6819",
-   "name": "Michael Pittman Jr.",
-   "team": "PIT",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036309",
-   "sleeperId": "7090",
-   "name": "Darnell Mooney",
-   "team": "NYG",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040785",
-   "sleeperId": "13264",
-   "name": "Dohnte Meyers",
-   "team": "CIN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041399",
-   "sleeperId": null,
-   "name": "CJ Daniels",
-   "team": "LAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040669",
-   "sleeperId": "12535",
-   "name": "Isaac TeSlaa",
-   "team": "DET",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036415",
-   "sleeperId": "6853",
-   "name": "Van Jefferson",
-   "team": "WAS",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040506",
-   "sleeperId": "13075",
-   "name": "Myles Price",
-   "team": "MIN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040718",
-   "sleeperId": "12530",
-   "name": "Travis Hunter",
-   "team": "JAC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035208",
-   "sleeperId": "6271",
-   "name": "Olamide Zaccheaus",
-   "team": "ATL",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040237",
-   "sleeperId": "12485",
-   "name": "Tez Johnson",
+   "gsisId": "00-0033921",
+   "sleeperId": "4037",
+   "name": "Chris Godwin Jr.",
    "team": "TBB",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0041529",
-   "sleeperId": "13338",
-   "name": "Kevin Coleman Jr.",
-   "team": "MIA",
+   "gsisId": "00-0041048",
+   "sleeperId": "13317",
+   "name": "Ted Hurst III",
+   "team": "TBB",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0037741",
-   "sleeperId": "8119",
-   "name": "Jahan Dotson",
-   "team": "ATL",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040890",
-   "sleeperId": "13413",
-   "name": "Cyrus Allen",
-   "team": "KCC",
+   "gsisId": "00-0033908",
+   "sleeperId": "4039",
+   "name": "Cooper Kupp",
+   "team": "SEA",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0036849",
-   "sleeperId": "7562",
-   "name": "Tutu Atwell",
-   "team": "LAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0034837",
-   "sleeperId": "4981",
-   "name": "Calvin Ridley",
-   "team": "TEN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037801",
-   "sleeperId": "8917",
-   "name": "KaVontae Turpin",
-   "team": "DAL",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041069",
-   "sleeperId": "13477",
-   "name": "Colbie Young",
-   "team": "CIN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037614",
-   "sleeperId": "8147",
-   "name": "John Metchie III",
-   "team": "CAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0032775",
-   "sleeperId": "3286",
-   "name": "Demarcus Robinson",
-   "team": "SFO",
+   "gsisId": "00-0034348",
+   "sleeperId": "5045",
+   "name": "Courtland Sutton",
+   "team": "DEN",
    "position": "WR",
    "flagged": false
   },
@@ -2206,34 +2070,98 @@
    "flagged": true
   },
   {
-   "gsisId": "00-0038359",
-   "sleeperId": "11168",
-   "name": "Xavier Smith",
-   "team": "LAR",
+   "gsisId": "00-0032464",
+   "sleeperId": "3634",
+   "name": "Kalif Raymond",
+   "team": "CHI",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0038976",
-   "sleeperId": "9494",
-   "name": "Marvin Mims Jr.",
-   "team": "DEN",
+   "gsisId": "00-0039894",
+   "sleeperId": "11624",
+   "name": "Xavier Worthy",
+   "team": "KCC",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0038608",
-   "sleeperId": "9504",
-   "name": "Kayshon Boutte",
-   "team": "HOU",
+   "gsisId": "00-0036407",
+   "sleeperId": "6783",
+   "name": "Jerry Jeudy",
+   "team": "CLE",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0033891",
-   "sleeperId": "4080",
-   "name": "Zay Jones",
-   "team": "ARI",
+   "gsisId": "00-0037545",
+   "sleeperId": "8676",
+   "name": "Rashid Shaheed",
+   "team": "SEA",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038544",
+   "sleeperId": "9754",
+   "name": "Quentin Johnston",
+   "team": "LAC",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036550",
+   "sleeperId": "7571",
+   "name": "Rashod Bateman",
+   "team": "BAL",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040729",
+   "sleeperId": "12483",
+   "name": "Jack Bech",
+   "team": "LVR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041525",
+   "sleeperId": "13311",
+   "name": "Chris Bell",
+   "team": "MIA",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038619",
+   "sleeperId": "10226",
+   "name": "Andrei Iosivas",
+   "team": "CIN",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0036261",
+   "sleeperId": "6803",
+   "name": "Brandon Aiyuk",
+   "team": "WAS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039893",
+   "sleeperId": "11631",
+   "name": "Brian Thomas Jr.",
+   "team": "JAC",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040669",
+   "sleeperId": "12535",
+   "name": "Isaac TeSlaa",
+   "team": "DET",
    "position": "WR",
    "flagged": false
   },
@@ -2246,12 +2174,92 @@
    "flagged": true
   },
   {
-   "gsisId": "00-0039868",
-   "sleeperId": "11627",
-   "name": "Troy Franklin",
-   "team": "DEN",
+   "gsisId": "00-0039901",
+   "sleeperId": "11637",
+   "name": "Keon Coleman",
+   "team": "BUF",
    "position": "WR",
    "flagged": false
+  },
+  {
+   "gsisId": "00-0040009",
+   "sleeperId": "12482",
+   "name": "Savion Williams",
+   "team": "GBP",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0036309",
+   "sleeperId": "7090",
+   "name": "Darnell Mooney",
+   "team": "NYG",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0032951",
+   "sleeperId": "3155",
+   "name": "Laquon Treadwell",
+   "team": "IND",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037741",
+   "sleeperId": "8119",
+   "name": "Jahan Dotson",
+   "team": "ATL",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039816",
+   "sleeperId": "11762",
+   "name": "Anthony Gould",
+   "team": "IND",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0034837",
+   "sleeperId": "4981",
+   "name": "Calvin Ridley",
+   "team": "TEN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036252",
+   "sleeperId": "6819",
+   "name": "Michael Pittman Jr.",
+   "team": "PIT",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040718",
+   "sleeperId": "12530",
+   "name": "Travis Hunter",
+   "team": "JAC",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041529",
+   "sleeperId": "13338",
+   "name": "Kevin Coleman Jr.",
+   "team": "MIA",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": null,
+   "sleeperId": null,
+   "name": "Roman Wilson",
+   "team": "PIT",
+   "position": "WR",
+   "flagged": true
   },
   {
    "gsisId": "00-0041051",
@@ -2259,29 +2267,53 @@
    "name": "Zavion Thomas",
    "team": "CHI",
    "position": "WR",
-   "flagged": false
+   "flagged": true
   },
   {
-   "gsisId": "00-0036630",
-   "sleeperId": "7595",
-   "name": "Tylan Wallace",
-   "team": "CLE",
+   "gsisId": "00-0040890",
+   "sleeperId": "13413",
+   "name": "Cyrus Allen",
+   "team": "KCC",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0040131",
-   "sleeperId": "12547",
-   "name": "Kyle Williams",
-   "team": "NEP",
+   "gsisId": "00-0041132",
+   "sleeperId": "13333",
+   "name": "Deion Burks",
+   "team": "IND",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035719",
+   "sleeperId": "5872",
+   "name": "Deebo Samuel Sr.",
+   "team": "SFO",
    "position": "WR",
    "flagged": true
   },
   {
-   "gsisId": "00-0036980",
-   "sleeperId": "7596",
-   "name": "Elijah Moore",
-   "team": "PHI",
+   "gsisId": "00-0040870",
+   "sleeperId": "13293",
+   "name": "Ja'Kobi Lane",
+   "team": "BAL",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035021",
+   "sleeperId": "6427",
+   "name": "Ashton Dulin",
+   "team": "IND",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040154",
+   "sleeperId": "12496",
+   "name": "Tai Felton",
+   "team": "MIN",
    "position": "WR",
    "flagged": false
   },
@@ -2294,66 +2326,26 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0040563",
-   "sleeperId": "12542",
-   "name": "Efton Chism III",
-   "team": "NEP",
+   "gsisId": "00-0040618",
+   "sleeperId": "13200",
+   "name": "Max Hurleman",
+   "team": "PIT",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0036261",
-   "sleeperId": "6803",
-   "name": "Brandon Aiyuk",
-   "team": "WAS",
+   "gsisId": "00-0038976",
+   "sleeperId": "9494",
+   "name": "Marvin Mims Jr.",
+   "team": "DEN",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0038496",
-   "sleeperId": "11306",
-   "name": "Xavier Gipson",
-   "team": "NYG",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040648",
-   "sleeperId": "12497",
-   "name": "Tory Horton",
-   "team": "SEA",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041044",
-   "sleeperId": "13320",
-   "name": "Zachariah Branch",
-   "team": "ATL",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037666",
-   "sleeperId": "8117",
-   "name": "Jalen Tolbert",
-   "team": "MIA",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0036259",
-   "sleeperId": "7049",
-   "name": "Jauan Jennings",
-   "team": "FA",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036463",
-   "sleeperId": "7521",
-   "name": "Chris Blair",
-   "team": "ATL",
+   "gsisId": "00-0036849",
+   "sleeperId": "7562",
+   "name": "Tutu Atwell",
+   "team": "LAR",
    "position": "WR",
    "flagged": false
   },
@@ -2366,28 +2358,116 @@
    "flagged": true
   },
   {
-   "gsisId": "00-0040432",
-   "sleeperId": "12889",
-   "name": "Beaux Collins",
+   "gsisId": "00-0041044",
+   "sleeperId": "13320",
+   "name": "Zachariah Branch",
    "team": "ATL",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0040618",
-   "sleeperId": "13200",
-   "name": "Max Hurleman",
-   "team": "PIT",
+   "gsisId": "00-0037291",
+   "sleeperId": "8180",
+   "name": "Jalen Nailor",
+   "team": "LVR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040785",
+   "sleeperId": "13264",
+   "name": "Dohnte Meyers",
+   "team": "CIN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035891",
+   "sleeperId": "7039",
+   "name": "Cody White",
+   "team": "MIN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041399",
+   "sleeperId": null,
+   "name": "CJ Daniels",
+   "team": "LAR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038608",
+   "sleeperId": "9504",
+   "name": "Kayshon Boutte",
+   "team": "HOU",
    "position": "WR",
    "flagged": true
   },
   {
-   "gsisId": "00-0040522",
-   "sleeperId": "12520",
-   "name": "Xavier Restrepo",
-   "team": "TEN",
+   "gsisId": "00-0038359",
+   "sleeperId": "11168",
+   "name": "Xavier Smith",
+   "team": "LAR",
    "position": "WR",
    "flagged": false
+  },
+  {
+   "gsisId": "00-0037614",
+   "sleeperId": "8147",
+   "name": "John Metchie III",
+   "team": "CAR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036415",
+   "sleeperId": "6853",
+   "name": "Van Jefferson",
+   "team": "WAS",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040237",
+   "sleeperId": "12485",
+   "name": "Tez Johnson",
+   "team": "TBB",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039868",
+   "sleeperId": "11627",
+   "name": "Troy Franklin",
+   "team": "DEN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037666",
+   "sleeperId": "8117",
+   "name": "Jalen Tolbert",
+   "team": "MIA",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035208",
+   "sleeperId": "6271",
+   "name": "Olamide Zaccheaus",
+   "team": "ATL",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040648",
+   "sleeperId": "12497",
+   "name": "Tory Horton",
+   "team": "SEA",
+   "position": "WR",
+   "flagged": true
   },
   {
    "gsisId": "00-0037091",
@@ -2398,10 +2478,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0039365",
-   "sleeperId": "11616",
-   "name": "Jacob Cowing",
-   "team": "SFO",
+   "gsisId": "00-0038496",
+   "sleeperId": "11306",
+   "name": "Xavier Gipson",
+   "team": "NYG",
    "position": "WR",
    "flagged": false
   },
@@ -2410,6 +2490,78 @@
    "sleeperId": "11377",
    "name": "Tyrell Shavers",
    "team": "BUF",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0032775",
+   "sleeperId": "3286",
+   "name": "Demarcus Robinson",
+   "team": "SFO",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040563",
+   "sleeperId": "12542",
+   "name": "Efton Chism III",
+   "team": "NEP",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0036630",
+   "sleeperId": "7595",
+   "name": "Tylan Wallace",
+   "team": "CLE",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036463",
+   "sleeperId": "7521",
+   "name": "Chris Blair",
+   "team": "ATL",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039792",
+   "sleeperId": "11629",
+   "name": "Devontez Walker",
+   "team": "BAL",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036271",
+   "sleeperId": "6927",
+   "name": "Quez Watkins",
+   "team": "IND",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041069",
+   "sleeperId": "13477",
+   "name": "Colbie Young",
+   "team": "CIN",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0036980",
+   "sleeperId": "7596",
+   "name": "Elijah Moore",
+   "team": "PHI",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039451",
+   "sleeperId": "11608",
+   "name": "Isaiah Williams",
+   "team": "NYJ",
    "position": "WR",
    "flagged": false
   },
@@ -2422,154 +2574,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0041106",
-   "sleeperId": "13554",
-   "name": "CJ Williams",
-   "team": "JAC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041070",
-   "sleeperId": "13297",
-   "name": "Reggie Virgil",
-   "team": "ARI",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040948",
-   "sleeperId": "13770",
-   "name": "J. Michael Sturdivant",
-   "team": "GBP",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039355",
-   "sleeperId": "11650",
-   "name": "Luke McCaffrey",
-   "team": "WAS",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0036331",
-   "sleeperId": "6847",
-   "name": "Devin Duvernay",
-   "team": "FA",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041099",
-   "sleeperId": "13533",
-   "name": "Barion Brown",
-   "team": "NOS",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041067",
-   "sleeperId": "13420",
-   "name": "Bryce Lance",
-   "team": "NOS",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040277",
-   "sleeperId": "13079",
-   "name": "Jahdae Walker",
-   "team": "CHI",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035891",
-   "sleeperId": "7039",
-   "name": "Cody White",
-   "team": "MIN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040782",
-   "sleeperId": "12503",
-   "name": "Isaiah Bond",
-   "team": "CLE",
-   "position": "WR",
-   "flagged": false
-  },
-  {
    "gsisId": "00-0038840",
    "sleeperId": "11157",
    "name": "Brycen Tremayne",
    "team": "CAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041176",
-   "sleeperId": "13760",
-   "name": "Jaden Bradley",
-   "team": "WAS",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039710",
-   "sleeperId": "11911",
-   "name": "Jeshaun Jones",
-   "team": "MIN",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038573",
-   "sleeperId": "10234",
-   "name": "Derius Davis",
-   "team": "LAC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0031236",
-   "sleeperId": "2197",
-   "name": "Brandin Cooks",
-   "team": "SFO",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041550",
-   "sleeperId": "13380",
-   "name": "Brenen Thompson",
-   "team": "LAC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039062",
-   "sleeperId": "10225",
-   "name": "Jonathan Mingo",
-   "team": "DAL",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0040298",
-   "sleeperId": "12863",
-   "name": "Andrew Armstrong",
-   "team": "KCC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039920",
-   "sleeperId": "11617",
-   "name": "Malachi Corley",
-   "team": "CLE",
    "position": "WR",
    "flagged": false
   },
@@ -2579,149 +2587,21 @@
    "name": "Skyy Moore",
    "team": "GBP",
    "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038938",
-   "sleeperId": "9497",
-   "name": "Jalin Hyatt",
-   "team": "NYG",
-   "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0040930",
-   "sleeperId": "13726",
-   "name": "Camden Brown",
-   "team": "DAL",
+   "gsisId": "00-0040277",
+   "sleeperId": "13079",
+   "name": "Jahdae Walker",
+   "team": "CHI",
    "position": "WR",
    "flagged": true
   },
   {
-   "gsisId": "00-0037524",
-   "sleeperId": "8250",
-   "name": "Tay Martin",
-   "team": "DET",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038839",
-   "sleeperId": "11068",
-   "name": "Mitch Tinsley",
-   "team": "CIN",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035500",
-   "sleeperId": "5970",
-   "name": "Greg Dortch",
-   "team": "BUF",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036775",
-   "sleeperId": "7865",
-   "name": "Brandon Smith",
-   "team": "PIT",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0035662",
-   "sleeperId": "5848",
-   "name": "Hollywood Brown",
-   "team": "FA",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0039589",
-   "sleeperId": "11994",
-   "name": "Kameron Johnson",
-   "team": "TBB",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038519",
-   "sleeperId": "11320",
-   "name": "Nikko Remigio",
-   "team": "HOU",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038728",
-   "sleeperId": "11056",
-   "name": "Jared Wayne",
-   "team": "MIA",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033589",
-   "sleeperId": "4274",
-   "name": "David Moore",
-   "team": "CAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040534",
-   "sleeperId": "12971",
-   "name": "Ke'Shawn Williams",
-   "team": "ARI",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036841",
-   "sleeperId": "7746",
-   "name": "Austin Trammell",
-   "team": "JAC",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037156",
-   "sleeperId": "8861",
-   "name": "Irvin Charles",
-   "team": "SEA",
-   "position": "WR",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0037132",
-   "sleeperId": "8414",
-   "name": "Britain Covey",
-   "team": "PHI",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0031763",
-   "sleeperId": "2750",
-   "name": "DeAndre Carter",
-   "team": "DET",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040597",
-   "sleeperId": "13011",
-   "name": "Brennan Presley",
-   "team": "LAR",
-   "position": "WR",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036387",
-   "sleeperId": "6798",
-   "name": "Jalen Reagor",
-   "team": "MIA",
+   "gsisId": null,
+   "sleeperId": null,
+   "name": "Qadir Ismail",
+   "team": "CHI",
    "position": "WR",
    "flagged": false
   },
@@ -2734,26 +2614,354 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0034854",
-   "sleeperId": "5773",
-   "name": "KhaDarel Hodge",
+   "gsisId": "00-0041099",
+   "sleeperId": "13533",
+   "name": "Barion Brown",
+   "team": "NOS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036387",
+   "sleeperId": "6798",
+   "name": "Jalen Reagor",
+   "team": "MIA",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040782",
+   "sleeperId": "12503",
+   "name": "Isaiah Bond",
+   "team": "CLE",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036182",
+   "sleeperId": "7496",
+   "name": "Nick Westbrook-Ikhine",
+   "team": "IND",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039365",
+   "sleeperId": "11616",
+   "name": "Jacob Cowing",
+   "team": "SFO",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041067",
+   "sleeperId": "13420",
+   "name": "Bryce Lance",
+   "team": "NOS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040948",
+   "sleeperId": "13770",
+   "name": "J. Michael Sturdivant",
+   "team": "GBP",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037745",
+   "sleeperId": "8223",
+   "name": "Velus Jones Jr.",
+   "team": "SEA",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039710",
+   "sleeperId": "11911",
+   "name": "Jeshaun Jones",
+   "team": "MIN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041267",
+   "sleeperId": "13825",
+   "name": "Malik McClain",
+   "team": "NYJ",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0031236",
+   "sleeperId": "2197",
+   "name": "Brandin Cooks",
    "team": "SFO",
    "position": "WR",
    "flagged": true
   },
   {
-   "gsisId": "00-0040934",
-   "sleeperId": "13325",
-   "name": "Jordan Hudson",
-   "team": "DAL",
+   "gsisId": "00-0038938",
+   "sleeperId": "9497",
+   "name": "Jalin Hyatt",
+   "team": "NYG",
    "position": "WR",
    "flagged": false
   },
   {
-   "gsisId": "00-0037744",
-   "sleeperId": "8130",
-   "name": "Trey McBride",
-   "team": "ARI",
+   "gsisId": "00-0037524",
+   "sleeperId": "8250",
+   "name": "Tay Martin",
+   "team": "DET",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033375",
+   "sleeperId": "4351",
+   "name": "Tim Patrick",
+   "team": "NYJ",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039920",
+   "sleeperId": "11617",
+   "name": "Malachi Corley",
+   "team": "CLE",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040432",
+   "sleeperId": "12889",
+   "name": "Beaux Collins",
+   "team": "ATL",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037093",
+   "sleeperId": "8527",
+   "name": "Dareke Young",
+   "team": "LVR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036345",
+   "sleeperId": "7066",
+   "name": "K.J. Osborn",
+   "team": "TEN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0032385",
+   "sleeperId": "3200",
+   "name": "Sterling Shepard",
+   "team": "NYJ",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040298",
+   "sleeperId": "12863",
+   "name": "Andrew Armstrong",
+   "team": "KCC",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0035500",
+   "sleeperId": "5970",
+   "name": "Greg Dortch",
+   "team": "BUF",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040894",
+   "sleeperId": "13329",
+   "name": "Malik Benson",
+   "team": "LVR",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0041443",
+   "sleeperId": "13402",
+   "name": "Skyler Bell",
+   "team": "BUF",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041106",
+   "sleeperId": "13554",
+   "name": "CJ Williams",
+   "team": "JAC",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038519",
+   "sleeperId": "11320",
+   "name": "Nikko Remigio",
+   "team": "HOU",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038839",
+   "sleeperId": "11068",
+   "name": "Mitch Tinsley",
+   "team": "CIN",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039355",
+   "sleeperId": "11650",
+   "name": "Luke McCaffrey",
+   "team": "WAS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036775",
+   "sleeperId": "7865",
+   "name": "Brandon Smith",
+   "team": "PIT",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0037132",
+   "sleeperId": "8414",
+   "name": "Britain Covey",
+   "team": "PHI",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040259",
+   "sleeperId": "13101",
+   "name": "Gage Larvadain",
+   "team": "BAL",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040597",
+   "sleeperId": "13011",
+   "name": "Brennan Presley",
+   "team": "LAR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0031763",
+   "sleeperId": "2750",
+   "name": "DeAndre Carter",
+   "team": "DET",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040876",
+   "sleeperId": "13268",
+   "name": "Elijah Sarratt",
+   "team": "BAL",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0033589",
+   "sleeperId": "4274",
+   "name": "David Moore",
+   "team": "CAR",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039589",
+   "sleeperId": "11994",
+   "name": "Kameron Johnson",
+   "team": "TBB",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040581",
+   "sleeperId": "12541",
+   "name": "Dont'e Thornton Jr.",
+   "team": "LVR",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0037156",
+   "sleeperId": "8861",
+   "name": "Irvin Charles",
+   "team": "SEA",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038573",
+   "sleeperId": "10234",
+   "name": "Derius Davis",
+   "team": "LAC",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041317",
+   "sleeperId": "13963",
+   "name": "Nick DeGennaro",
+   "team": "WAS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040218",
+   "sleeperId": "12523",
+   "name": "Jimmy Horn Jr.",
+   "team": "CLE",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038728",
+   "sleeperId": "11056",
+   "name": "Jared Wayne",
+   "team": "MIA",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0032398",
+   "sleeperId": "3269",
+   "name": "Chris Moore",
+   "team": "BAL",
+   "position": "WR",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038979",
+   "sleeperId": "10444",
+   "name": "Cedric Tillman",
+   "team": "NOS",
+   "position": "WR",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039338",
+   "sleeperId": "11604",
+   "name": "Brock Bowers",
+   "team": "LVR",
    "position": "TE",
    "flagged": false
   },
@@ -2766,18 +2974,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037838",
-   "sleeperId": "8131",
-   "name": "Isaiah Likely",
-   "team": "NYG",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035229",
-   "sleeperId": "5844",
-   "name": "T.J. Hockenson",
-   "team": "MIN",
+   "gsisId": "00-0040663",
+   "sleeperId": "12506",
+   "name": "Harold Fannin Jr.",
+   "team": "CLE",
    "position": "TE",
    "flagged": false
   },
@@ -2790,10 +2990,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0040663",
-   "sleeperId": "12506",
-   "name": "Harold Fannin Jr.",
-   "team": "CLE",
+   "gsisId": "00-0037838",
+   "sleeperId": "8131",
+   "name": "Isaiah Likely",
+   "team": "NYG",
    "position": "TE",
    "flagged": true
   },
@@ -2803,29 +3003,21 @@
    "name": "Sam LaPorta",
    "team": "DET",
    "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037809",
-   "sleeperId": "8210",
-   "name": "Chig Okonkwo",
-   "team": "WAS",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036970",
-   "sleeperId": "7553",
-   "name": "Kyle Pitts Sr.",
-   "team": "ATL",
-   "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0038996",
-   "sleeperId": "9484",
-   "name": "Tucker Kraft",
-   "team": "GBP",
+   "gsisId": "00-0035229",
+   "sleeperId": "5844",
+   "name": "T.J. Hockenson",
+   "team": "MIN",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040128",
+   "sleeperId": "12518",
+   "name": "Tyler Warren",
+   "team": "IND",
    "position": "TE",
    "flagged": false
   },
@@ -2838,18 +3030,34 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0034829",
-   "sleeperId": "4993",
-   "name": "Mike Gesicki",
-   "team": "CIN",
+   "gsisId": "00-0037809",
+   "sleeperId": "8210",
+   "name": "Chig Okonkwo",
+   "team": "WAS",
    "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0033090",
-   "sleeperId": "3214",
-   "name": "Hunter Henry",
-   "team": "NEP",
+   "gsisId": "00-0038996",
+   "sleeperId": "9484",
+   "name": "Tucker Kraft",
+   "team": "GBP",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036970",
+   "sleeperId": "7553",
+   "name": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038935",
+   "sleeperId": "9480",
+   "name": "Brenton Strange",
+   "team": "JAC",
    "position": "TE",
    "flagged": false
   },
@@ -2862,14 +3070,6 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037252",
-   "sleeperId": "8172",
-   "name": "Greg Dulcich",
-   "team": "MIA",
-   "position": "TE",
-   "flagged": true
-  },
-  {
    "gsisId": "00-0034383",
    "sleeperId": "5001",
    "name": "Dalton Schultz",
@@ -2878,10 +3078,26 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0041558",
-   "sleeperId": "13322",
-   "name": "Sam Roush",
-   "team": "CHI",
+   "gsisId": "00-0033090",
+   "sleeperId": "3214",
+   "name": "Hunter Henry",
+   "team": "NEP",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0031610",
+   "sleeperId": "2505",
+   "name": "Darren Waller",
+   "team": "CAR",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0034753",
+   "sleeperId": "5012",
+   "name": "Mark Andrews",
+   "team": "BAL",
    "position": "TE",
    "flagged": false
   },
@@ -2894,12 +3110,60 @@
    "flagged": true
   },
   {
+   "gsisId": "00-0036894",
+   "sleeperId": "7600",
+   "name": "Pat Freiermuth",
+   "team": "PIT",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0034829",
+   "sleeperId": "4993",
+   "name": "Mike Gesicki",
+   "team": "CIN",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038129",
+   "sleeperId": "8111",
+   "name": "Cade Otton",
+   "team": "TBB",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039066",
+   "sleeperId": "9482",
+   "name": "Michael Mayer",
+   "team": "LVR",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037252",
+   "sleeperId": "8172",
+   "name": "Greg Dulcich",
+   "team": "MIA",
+   "position": "TE",
+   "flagged": false
+  },
+  {
    "gsisId": "00-0036244",
    "sleeperId": "6865",
    "name": "Colby Parkinson",
    "team": "LAR",
    "position": "TE",
    "flagged": false
+  },
+  {
+   "gsisId": "00-0041395",
+   "sleeperId": "13421",
+   "name": "Eli Raridon",
+   "team": "NEP",
+   "position": "TE",
+   "flagged": true
   },
   {
    "gsisId": "00-0040584",
@@ -2910,50 +3174,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0038129",
-   "sleeperId": "8111",
-   "name": "Cade Otton",
-   "team": "TBB",
+   "gsisId": "00-0040736",
+   "sleeperId": "12498",
+   "name": "Mason Taylor",
+   "team": "NYJ",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0036894",
-   "sleeperId": "7600",
-   "name": "Pat Freiermuth",
-   "team": "PIT",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0031610",
-   "sleeperId": "2505",
-   "name": "Darren Waller",
-   "team": "CAR",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0033881",
-   "sleeperId": "4066",
-   "name": "Evan Engram",
-   "team": "DEN",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041395",
-   "sleeperId": "13421",
-   "name": "Eli Raridon",
-   "team": "NEP",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038558",
-   "sleeperId": "9479",
-   "name": "Darnell Washington",
-   "team": "PIT",
+   "gsisId": "00-0041558",
+   "sleeperId": "13322",
+   "name": "Sam Roush",
+   "team": "CHI",
    "position": "TE",
    "flagged": false
   },
@@ -2963,85 +3195,13 @@
    "name": "Tommy Tremble",
    "team": "CAR",
    "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041503",
-   "sleeperId": "13299",
-   "name": "Nate Boerkircher",
-   "team": "JAC",
-   "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0036040",
-   "sleeperId": "7002",
-   "name": "Juwan Johnson",
-   "team": "NOS",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0039530",
-   "sleeperId": "11593",
-   "name": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0035644",
-   "sleeperId": "5857",
-   "name": "Noah Fant",
-   "team": "NOS",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0038935",
-   "sleeperId": "9480",
-   "name": "Brenton Strange",
-   "team": "JAC",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0036637",
-   "sleeperId": "7828",
-   "name": "Noah Gray",
-   "team": "KCC",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0030061",
-   "sleeperId": "1339",
-   "name": "Zach Ertz",
-   "team": "PHI",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0041483",
-   "sleeperId": "13349",
-   "name": "Eli Stowers",
-   "team": "PHI",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041116",
-   "sleeperId": "13282",
-   "name": "Jack Endries",
-   "team": "CIN",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0035689",
-   "sleeperId": "5906",
-   "name": "Dawson Knox",
-   "team": "BUF",
+   "gsisId": "00-0033881",
+   "sleeperId": "4066",
+   "name": "Evan Engram",
+   "team": "DEN",
    "position": "TE",
    "flagged": false
   },
@@ -3054,34 +3214,58 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0040187",
-   "sleeperId": "12473",
-   "name": "Mitchell Evans",
-   "team": "CAR",
+   "gsisId": "00-0036040",
+   "sleeperId": "7002",
+   "name": "Juwan Johnson",
+   "team": "NOS",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0038046",
-   "sleeperId": "8127",
-   "name": "Charlie Kolar",
-   "team": "LAC",
+   "gsisId": "00-0038558",
+   "sleeperId": "9479",
+   "name": "Darnell Washington",
+   "team": "PIT",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0040189",
-   "sleeperId": "12493",
-   "name": "Oronde Gadsden II",
-   "team": "LAC",
+   "gsisId": "00-0035644",
+   "sleeperId": "5857",
+   "name": "Noah Fant",
+   "team": "NOS",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041032",
+   "sleeperId": "13330",
+   "name": "Kenyon Sadiq",
+   "team": "NYJ",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0034351",
+   "sleeperId": "5022",
+   "name": "Dallas Goedert",
+   "team": "PHI",
    "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0039041",
-   "sleeperId": "10231",
-   "name": "Elijah Higgins",
-   "team": "ARI",
+   "gsisId": "00-0036637",
+   "sleeperId": "7828",
+   "name": "Noah Gray",
+   "team": "KCC",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041483",
+   "sleeperId": "13349",
+   "name": "Eli Stowers",
+   "team": "PHI",
    "position": "TE",
    "flagged": false
   },
@@ -3094,12 +3278,28 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0038041",
-   "sleeperId": "8110",
-   "name": "Jake Ferguson",
-   "team": "DAL",
+   "gsisId": "00-0040187",
+   "sleeperId": "12473",
+   "name": "Mitchell Evans",
+   "team": "CAR",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041116",
+   "sleeperId": "13282",
+   "name": "Jack Endries",
+   "team": "CIN",
    "position": "TE",
    "flagged": true
+  },
+  {
+   "gsisId": "00-0041510",
+   "sleeperId": "13278",
+   "name": "Max Klare",
+   "team": "LAR",
+   "position": "TE",
+   "flagged": false
   },
   {
    "gsisId": "00-0038115",
@@ -3110,106 +3310,26 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0035631",
-   "sleeperId": "6001",
-   "name": "Drew Sample",
-   "team": "CIN",
+   "gsisId": "00-0035689",
+   "sleeperId": "5906",
+   "name": "Dawson Knox",
+   "team": "BUF",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0041510",
-   "sleeperId": "13278",
-   "name": "Max Klare",
-   "team": "LAR",
+   "gsisId": "00-0038046",
+   "sleeperId": "8127",
+   "name": "Charlie Kolar",
+   "team": "LAC",
    "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0036422",
-   "sleeperId": "6869",
-   "name": "Adam Trautman",
-   "team": "DEN",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0032392",
-   "sleeperId": "3202",
-   "name": "Austin Hooper",
-   "team": "ATL",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0036754",
-   "sleeperId": "7891",
-   "name": "Brock Wright",
-   "team": "DET",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040215",
-   "sleeperId": "12700",
-   "name": "Gavin Bartholomew",
-   "team": "MIN",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0034981",
-   "sleeperId": "5985",
-   "name": "Foster Moreau",
-   "team": "HOU",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038783",
-   "sleeperId": "11433",
-   "name": "Nate Adkins",
-   "team": "DEN",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040126",
-   "sleeperId": "12517",
-   "name": "Colston Loveland",
-   "team": "CHI",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0041084",
-   "sleeperId": "13408",
-   "name": "Tanner Koziol",
+   "gsisId": "00-0041503",
+   "sleeperId": "13299",
+   "name": "Nate Boerkircher",
    "team": "JAC",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0036429",
-   "sleeperId": "7075",
-   "name": "Charlie Woerner",
-   "team": "ATL",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0038547",
-   "sleeperId": "10871",
-   "name": "Luke Schoonmaker",
-   "team": "DAL",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0040225",
-   "sleeperId": "12715",
-   "name": "Thomas Fidone II",
-   "team": "NYG",
    "position": "TE",
    "flagged": false
   },
@@ -3222,50 +3342,98 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0039912",
-   "sleeperId": "11596",
-   "name": "Ben Sinnott",
-   "team": "WAS",
+   "gsisId": null,
+   "sleeperId": null,
+   "name": "Matt Hibner",
+   "team": "BAL",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0037004",
-   "sleeperId": "7535",
-   "name": "Hunter Long",
-   "team": "ARI",
+   "gsisId": "00-0040887",
+   "sleeperId": "13273",
+   "name": "Josh Cuevas",
+   "team": "BAL",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0041041",
-   "sleeperId": "13319",
-   "name": "Oscar Delp",
-   "team": "NOS",
+   "gsisId": "00-0035631",
+   "sleeperId": "6001",
+   "name": "Drew Sample",
+   "team": "CIN",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0030061",
+   "sleeperId": "1339",
+   "name": "Zach Ertz",
+   "team": "PHI",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0040189",
+   "sleeperId": "12493",
+   "name": "Oronde Gadsden II",
+   "team": "LAC",
    "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0038710",
-   "sleeperId": "11201",
-   "name": "Blake Whiteheart",
-   "team": "CLE",
+   "gsisId": "00-0036754",
+   "sleeperId": "7891",
+   "name": "Brock Wright",
+   "team": "DET",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0039847",
-   "sleeperId": "11597",
-   "name": "Theo Johnson",
-   "team": "NYG",
+   "gsisId": "00-0041094",
+   "sleeperId": "13308",
+   "name": "Bauer Sharp",
+   "team": "TBB",
    "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0040509",
-   "sleeperId": "13121",
-   "name": "Ben Yurosek",
+   "gsisId": "00-0040126",
+   "sleeperId": "12517",
+   "name": "Colston Loveland",
+   "team": "CHI",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040215",
+   "sleeperId": "12700",
+   "name": "Gavin Bartholomew",
    "team": "MIN",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036422",
+   "sleeperId": "6869",
+   "name": "Adam Trautman",
+   "team": "DEN",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038783",
+   "sleeperId": "11433",
+   "name": "Nate Adkins",
+   "team": "DEN",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0034981",
+   "sleeperId": "5985",
+   "name": "Foster Moreau",
+   "team": "HOU",
    "position": "TE",
    "flagged": false
   },
@@ -3278,10 +3446,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0041094",
-   "sleeperId": "13308",
-   "name": "Bauer Sharp",
-   "team": "TBB",
+   "gsisId": "00-0036887",
+   "sleeperId": "7842",
+   "name": "Luke Farrell",
+   "team": "SFO",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036429",
+   "sleeperId": "7075",
+   "name": "Charlie Woerner",
+   "team": "ATL",
    "position": "TE",
    "flagged": true
   },
@@ -3302,6 +3478,62 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0039912",
+   "sleeperId": "11596",
+   "name": "Ben Sinnott",
+   "team": "WAS",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0038710",
+   "sleeperId": "11201",
+   "name": "Blake Whiteheart",
+   "team": "CLE",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0032392",
+   "sleeperId": "3202",
+   "name": "Austin Hooper",
+   "team": "ATL",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040225",
+   "sleeperId": "12715",
+   "name": "Thomas Fidone II",
+   "team": "NYG",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0039847",
+   "sleeperId": "11597",
+   "name": "Theo Johnson",
+   "team": "NYG",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0040509",
+   "sleeperId": "13121",
+   "name": "Ben Yurosek",
+   "team": "MIN",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041041",
+   "sleeperId": "13319",
+   "name": "Oscar Delp",
+   "team": "NOS",
+   "position": "TE",
+   "flagged": false
+  },
+  {
    "gsisId": "00-0033576",
    "sleeperId": "4189",
    "name": "Eric Saubert",
@@ -3310,26 +3542,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0033858",
-   "sleeperId": "4144",
-   "name": "Jonnu Smith",
-   "team": "GBP",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0036887",
-   "sleeperId": "7842",
-   "name": "Luke Farrell",
-   "team": "SFO",
+   "gsisId": "00-0037292",
+   "sleeperId": "8489",
+   "name": "Drew Ogletree",
+   "team": "IND",
    "position": "TE",
    "flagged": false
   },
   {
-   "gsisId": "00-0036628",
-   "sleeperId": "7716",
-   "name": "John Bates",
-   "team": "WAS",
+   "gsisId": "00-0034365",
+   "sleeperId": "4995",
+   "name": "Ian Thomas",
+   "team": "LVR",
    "position": "TE",
    "flagged": false
   },
@@ -3342,6 +3566,30 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0033858",
+   "sleeperId": "4144",
+   "name": "Jonnu Smith",
+   "team": "GBP",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033246",
+   "sleeperId": "4314",
+   "name": "Johnny Mundt",
+   "team": "PHI",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0041084",
+   "sleeperId": "13408",
+   "name": "Tanner Koziol",
+   "team": "JAC",
+   "position": "TE",
+   "flagged": true
+  },
+  {
    "gsisId": "00-0040598",
    "sleeperId": "13013",
    "name": "Mark Redman",
@@ -3350,10 +3598,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037282",
-   "sleeperId": "8170",
-   "name": "James Mitchell",
-   "team": "DAL",
+   "gsisId": "00-0033439",
+   "sleeperId": "4443",
+   "name": "Pharaoh Brown",
+   "team": "IND",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037304",
+   "sleeperId": "8181",
+   "name": "Connor Heyward",
+   "team": "LVR",
    "position": "TE",
    "flagged": true
   },
@@ -3366,10 +3622,10 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0040363",
-   "sleeperId": "12765",
-   "name": "Keleki Latu",
-   "team": "BUF",
+   "gsisId": "00-0036628",
+   "sleeperId": "7716",
+   "name": "John Bates",
+   "team": "WAS",
    "position": "TE",
    "flagged": false
   },
@@ -3382,26 +3638,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0036590",
-   "sleeperId": "7536",
-   "name": "Quintin Morris",
-   "team": "JAC",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0036741",
-   "sleeperId": "7946",
-   "name": "Jack Stoll",
-   "team": "LAR",
+   "gsisId": "00-0040363",
+   "sleeperId": "12765",
+   "name": "Keleki Latu",
+   "team": "BUF",
    "position": "TE",
    "flagged": true
   },
   {
-   "gsisId": "00-0039686",
-   "sleeperId": "11942",
-   "name": "Colson Yankoff",
-   "team": "WAS",
+   "gsisId": "00-0038394",
+   "sleeperId": "10220",
+   "name": "Will Mallory",
+   "team": "IND",
    "position": "TE",
    "flagged": false
   },
@@ -3422,58 +3670,18 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0037277",
-   "sleeperId": "8227",
-   "name": "Teagan Quitoriano",
-   "team": "ARI",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037340",
-   "sleeperId": "8799",
-   "name": "Zaire Mitchell-Paden",
-   "team": "CLE",
-   "position": "TE",
-   "flagged": true
-  },
-  {
-   "gsisId": "00-0033246",
-   "sleeperId": "4314",
-   "name": "Johnny Mundt",
-   "team": "PHI",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": "00-0037317",
-   "sleeperId": "8523",
-   "name": "Nick Muse",
-   "team": "ATL",
-   "position": "TE",
-   "flagged": false
-  },
-  {
-   "gsisId": null,
-   "sleeperId": null,
-   "name": "Hayden Large",
-   "team": "CHI",
-   "position": "TE",
-   "flagged": true
-  },
-  {
    "gsisId": "00-0038643",
    "sleeperId": "10224",
    "name": "Brayden Willis",
    "team": "SFO",
    "position": "TE",
-   "flagged": false
+   "flagged": true
   },
   {
-   "gsisId": "00-0033757",
-   "sleeperId": "4602",
-   "name": "Robert Tonyan",
-   "team": "PIT",
+   "gsisId": "00-0036590",
+   "sleeperId": "7536",
+   "name": "Quintin Morris",
+   "team": "JAC",
    "position": "TE",
    "flagged": false
   },
@@ -3486,10 +3694,74 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0036556",
+   "sleeperId": "7568",
+   "name": "Brevin Jordan",
+   "team": "HOU",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0033757",
+   "sleeperId": "4602",
+   "name": "Robert Tonyan",
+   "team": "PIT",
+   "position": "TE",
+   "flagged": true
+  },
+  {
+   "gsisId": "00-0037805",
+   "sleeperId": "8145",
+   "name": "Jeremy Ruckert",
+   "team": "NYJ",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0032394",
+   "sleeperId": "3258",
+   "name": "Nick Vannett",
+   "team": "BAL",
+   "position": "TE",
+   "flagged": false
+  },
+  {
    "gsisId": "00-0031484",
    "sleeperId": "3048",
    "name": "Chris Manhertz",
    "team": "NYG",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037317",
+   "sleeperId": "8523",
+   "name": "Nick Muse",
+   "team": "ATL",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036825",
+   "sleeperId": "7531",
+   "name": "Feleipe Franks",
+   "team": "CAR",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037306",
+   "sleeperId": "8500",
+   "name": "John FitzPatrick",
+   "team": "KCC",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0039686",
+   "sleeperId": "11942",
+   "name": "Colson Yankoff",
+   "team": "WAS",
    "position": "TE",
    "flagged": false
   },
@@ -3502,12 +3774,20 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0041579",
-   "sleeperId": "13429",
-   "name": "Seydou Traore",
-   "team": "MIA",
+   "gsisId": "00-0040488",
+   "sleeperId": "13122",
+   "name": "Carter Runyon",
+   "team": "LVR",
    "position": "TE",
    "flagged": false
+  },
+  {
+   "gsisId": "00-0041077",
+   "sleeperId": "13400",
+   "name": "Justin Joly",
+   "team": "MIA",
+   "position": "TE",
+   "flagged": true
   },
   {
    "gsisId": "00-0039631",
@@ -3518,6 +3798,22 @@
    "flagged": false
   },
   {
+   "gsisId": "00-0037340",
+   "sleeperId": "8799",
+   "name": "Zaire Mitchell-Paden",
+   "team": "CLE",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0036741",
+   "sleeperId": "7946",
+   "name": "Jack Stoll",
+   "team": "LAR",
+   "position": "TE",
+   "flagged": true
+  },
+  {
    "gsisId": "00-0038564",
    "sleeperId": "10210",
    "name": "Cameron Latu",
@@ -3526,10 +3822,26 @@
    "flagged": false
   },
   {
-   "gsisId": "00-0036825",
-   "sleeperId": "7531",
-   "name": "Feleipe Franks",
-   "team": "CAR",
+   "gsisId": "00-0041131",
+   "sleeperId": "13580",
+   "name": "Carsen Ryan",
+   "team": "CLE",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0037311",
+   "sleeperId": "8484",
+   "name": "Ko Kieft",
+   "team": "TBB",
+   "position": "TE",
+   "flagged": false
+  },
+  {
+   "gsisId": "00-0038488",
+   "sleeperId": "11280",
+   "name": "Brady Russell",
+   "team": "SEA",
    "position": "TE",
    "flagged": false
   }
